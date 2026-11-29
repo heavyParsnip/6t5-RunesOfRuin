@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://vl5d7ut22l6v" path="res://ui/journal.gd" id="1_affel"]
 [ext_resource type="Texture2D" uid="uid://db3a5scr2w0r4" path="res://Assets/runes/WIND.png" id="2_5jn5y"]
 [ext_resource type="Shader" uid="uid://bxuw7phb8qlba" path="res://scripts/player/runefloat.gdshader" id="2_oap4u"]
-[ext_resource type="Texture2D" uid="uid://rqb0gq0itskr" path="res://Assets/UI/U I.png" id="4_bg5ji"]
+[ext_resource type="Texture2D" uid="uid://do0iqeajti54a" path="res://Assets/UI/U I.png" id="4_bg5ji"]
 [ext_resource type="Texture2D" uid="uid://b1yid7o0xc15u" path="res://Assets/runes/FIRE.png" id="4_lgl1s"]
 [ext_resource type="Texture2D" uid="uid://bpq1wlopk0sl1" path="res://Assets/runes/AROUND.png" id="5_xu8wh"]
 [ext_resource type="Texture2D" uid="uid://dqktkd7vntf3f" path="res://Assets/runes/BELOW.png" id="6_bdgml"]

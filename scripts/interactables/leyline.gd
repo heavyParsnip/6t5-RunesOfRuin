@@ -56,6 +56,7 @@ func check_for_press():
 		off()
 
 func on():
+	SFX.play_once(self, SFX.leyline_activate)
 	print("switch is on!")
 	is_activated = true
 	a_sprite.play("glow")

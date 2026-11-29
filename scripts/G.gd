@@ -17,6 +17,8 @@ const level_4 : String = "res://levels/unified_1_wind.tscn"
 const level_5 : String = "res://levels/f1_firearound.tscn"
 const level_6 : String = "res://levels/f2_firethere.tscn"
 const level_7 : String = "res://levels/f3_firebelow.tscn"
+const level_8 : String = "res://levels/unified_2_fire&wind.tscn"
+const level_9 : String = "res://levels/unified_3_fire&wind.tscn"
 
 const LEVELS : Array[String] = [
 	level_0,
@@ -26,7 +28,9 @@ const LEVELS : Array[String] = [
 	level_4,
 	level_5,
 	level_6,
-	level_7
+	level_7,
+	level_8,
+	level_9
 ]
 
 const FIRE : PackedScene = preload("res://scripts/interactables/fire.tscn")

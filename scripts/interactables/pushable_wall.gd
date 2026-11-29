@@ -30,6 +30,7 @@ func get_wind(dir: Vector2) -> void:
 func get_fire():
 	if !is_burning:
 		is_burning = true
+		SFX.set_loop(self, &"BurnAudio", SFX.crate_burn, true)
 		var fire = G.FIRE.instantiate()
 		add_child.call_deferred(fire)
 

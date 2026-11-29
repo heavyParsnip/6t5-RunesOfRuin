@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://dndftitaxgdt1"]
+
+[ext_resource type="Script" uid="uid://b8scx3vo2f7p1" path="res://audio/sfx.gd" id="1"]
+[ext_resource type="AudioStream" uid="uid://g2l7e5l62kny" path="res://audio/else/wind-swoosh.wav" id="2_bpyjp"]
+[ext_resource type="AudioStream" uid="uid://q7fxbt7nrjmu" path="res://audio/kenney_rpg-audio/footstep06.ogg" id="2_uw3lf"]
+[ext_resource type="AudioStream" uid="uid://c2bukjm5g8uqx" path="res://audio/else/wind-blowing-ambience.wav" id="2_ye86a"]
+[ext_resource type="AudioStream" uid="uid://8v4dislia76q" path="res://audio/kenney_rpg-audio/metalLatch.ogg" id="3_1tj8e"]
+[ext_resource type="AudioStream" uid="uid://bbwdxjr1iw4fb" path="res://audio/else/transition-windy-swoosh.wav" id="3_vqh8a"]
+[ext_resource type="AudioStream" uid="uid://bypuqxe3enhgp" path="res://audio/else/fire-swoosh.wav" id="5_11mp7"]
+[ext_resource type="AudioStream" uid="uid://cofsmnks8grfx" path="res://audio/else/fireball-spell.wav" id="6_11mp7"]
+[ext_resource type="AudioStream" uid="uid://5l5chvcxk63k" path="res://audio/else/flame.wav" id="7_idyyy"]
+[ext_resource type="AudioStream" uid="uid://r57j5slta4ky" path="res://audio/else/explosion.wav" id="9_wq1xh"]
+[ext_resource type="AudioStream" uid="uid://bmpje6bv17hkl" path="res://audio/else/stone slide.mp3" id="10_s5wr3"]
+[ext_resource type="AudioStream" uid="uid://crj1sfko731a1" path="res://audio/else/magic-sparkle-whoosh.wav" id="11_dq3kb"]
+[ext_resource type="AudioStream" uid="uid://c2g1pkewh364h" path="res://audio/else/grate.mp3" id="11_s5wr3"]
+[ext_resource type="AudioStream" uid="uid://sqkrww2iqqad" path="res://audio/else/fire-torch-whoosh.mp3" id="11_wq1xh"]
+[ext_resource type="AudioStream" uid="uid://dxibfvsuw1ch3" path="res://audio/else/firewood-burning-sound.mp3" id="15_ualhw"]
+
+[node name="SFX" type="Node" unique_id=1063278315]
+script = ExtResource("1")
+wind_around = ExtResource("2_bpyjp")
+wind_there = ExtResource("3_vqh8a")
+wind_below = ExtResource("2_ye86a")
+fire_around = ExtResource("5_11mp7")
+fire_there = ExtResource("6_11mp7")
+fire_below = ExtResource("7_idyyy")
+player_step = ExtResource("2_uw3lf")
+bomb_explosion = ExtResource("9_wq1xh")
+stone_door = ExtResource("10_s5wr3")
+grate_slide = ExtResource("11_s5wr3")
+leyline_activate = ExtResource("11_dq3kb")
+switch_click = ExtResource("3_1tj8e")
+torch_burn = ExtResource("11_wq1xh")
+crate_burn = ExtResource("15_ualhw")

@@ -23,6 +23,7 @@ func get_wind(_dir : Vector2):
 func get_fire():
 	if !is_burning:
 		is_burning = true
+		SFX.play_once(self, SFX.torch_burn)
 		a_sprite.play("burning")
 		burn_timer.start()
 		activated.emit()

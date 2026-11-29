@@ -9,7 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://b2yf8adijh03m" path="res://ui/spell_journal_ui.tscn" id="7_4cm0k"]
 [ext_resource type="PackedScene" uid="uid://cncpag0xnkhu6" path="res://scripts/interactables/wall.tscn" id="8_cp3lq"]
 [ext_resource type="PackedScene" uid="uid://yb5hgwx3nse8" path="res://scripts/interactables/pushable_wall.tscn" id="8_jv8y6"]
-[ext_resource type="PackedScene" uid="uid://bedhx0adurjac" path="res://scripts/interactables/grate.tscn" id="9_dyby2"]
+[ext_resource type="PackedScene" uid="uid://dhhte3xbvpxc8" path="res://scripts/interactables/grate.tscn" id="9_dyby2"]
 [ext_resource type="PackedScene" uid="uid://2l2p1tycgy2q" path="res://scripts/interactables/level_exit.tscn" id="10_4cm0k"]
 [ext_resource type="PackedScene" uid="uid://d4cowsdoa57i" path="res://scripts/interactables/torch.tscn" id="12_dyby2"]
 [ext_resource type="PackedScene" uid="uid://s88nmd5o6y7w" path="res://scripts/level_select.tscn" id="13_4cm0k"]
@@ -459,9 +459,6 @@ position = Vector2(-184, -96)
 
 [node name="PushableWall11" parent="." unique_id=947008211 instance=ExtResource("8_jv8y6")]
 position = Vector2(-184, 32)
-
-[node name="PushableWall8" parent="." unique_id=1227895252 instance=ExtResource("8_jv8y6")]
-position = Vector2(-120, -32)
 
 [node name="PushableWall9" parent="." unique_id=926475466 instance=ExtResource("8_jv8y6")]
 position = Vector2(-120, 32)
