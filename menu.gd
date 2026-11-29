@@ -1,5 +1,7 @@
 extends Node2D
 
+var starting := false
+
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -12,6 +14,11 @@ func _process(delta: float) -> void:
 
 
 func _on_start_pressed() -> void:
+	if starting:
+		return
+	starting = true
+	FadeScreen.transition()
+	await FadeScreen.on_transition_finished
 	get_tree().change_scene_to_file("res://levels/tutorial_0_cast_a_spell.tscn")
 
 
