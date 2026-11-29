@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://b4wdjxqovjfiw" path="res://Assets/Floor/floor_2.png" id="4_7d0c5"]
 [ext_resource type="Texture2D" uid="uid://clxbve3restq3" path="res://Assets/Floor/floor_3.png" id="5_auvqw"]
 [ext_resource type="Texture2D" uid="uid://bmp8y7cnl4fyx" path="res://Assets/Floor/floor_4.png" id="6_s24at"]
+[ext_resource type="Texture2D" uid="uid://d4c5wbnaswuib" path="res://Assets/Wall Tiles/wall_edges_sheet.png" id="6_ucm3g"]
 [ext_resource type="PackedScene" uid="uid://cncpag0xnkhu6" path="res://scripts/interactables/wall.tscn" id="7_auvqw"]
 [ext_resource type="PackedScene" uid="uid://b2yf8adijh03m" path="res://ui/spell_journal_ui.tscn" id="7_o1e54"]
 [ext_resource type="PackedScene" uid="uid://s88nmd5o6y7w" path="res://scripts/level_select.tscn" id="8_o2v8e"]
@@ -303,6 +304,51 @@ texture = ExtResource("6_s24at")
 texture_region_size = Vector2i(64, 64)
 0:0/0 = 0
 
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_edadh"]
+texture = ExtResource("6_ucm3g")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+0:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+
 [sub_resource type="TileSet" id="TileSet_fhjkk"]
 tile_size = Vector2i(64, 64)
 sources/0 = SubResource("TileSetAtlasSource_juay1")
@@ -310,6 +356,7 @@ sources/1 = SubResource("TileSetAtlasSource_0youm")
 sources/2 = SubResource("TileSetAtlasSource_olf46")
 sources/3 = SubResource("TileSetAtlasSource_efbd8")
 sources/4 = SubResource("TileSetAtlasSource_02tyl")
+sources/5 = SubResource("TileSetAtlasSource_edadh")
 
 [node name="root" type="Node2D" unique_id=932041039]
 
@@ -320,6 +367,12 @@ zoom = Vector2(0.9, 0.9)
 z_index = -1
 position = Vector2(-128, 0)
 tile_map_data = PackedByteArray("AAD9/wQAAQAAAAAAAAD8//3/AAAAAAYAAAD7//3/AAAAAAYAAAD6//3/AAAAAAYAAAD6//z/AAAAAAYAAAD6//v/AAAAAAYAAAD6//r/AAAAAAYAAAD7//r/AAAAAAYAAAD8//r/AAAAAAYAAAD9//r/AAAAAAYAAAD+//r/AAAAAAYAAAD+//v/AAAAAAYAAAD+//z/AAAAAAYAAAD+//3/AAAAAAYAAAD///3/AAAAAAYAAAD///7/AAAAAAYAAAD/////AAAAAAYAAAAAAP//AAAAAAYAAAAAAP7/AAAAAAYAAAAAAP3/AAAAAAYAAAAAAAAAAAAAAAYAAAAAAAEAAAAAAAYAAAAAAAIAAAAAAAYAAAAAAAMAAAAAAAYAAAAAAAQAAAAAAAYAAAAAAAUAAAAAAAYAAAD//wUAAAAAAAYAAAD+/wUAAAAAAAYAAAD9/wUAAAAAAAYAAAD8/wUAAAAAAAYAAAD7/wUAAAAAAAYAAAD7/wQAAAAAAAYAAAD7/wMAAAAAAAYAAAD7/wIAAAAAAAYAAAD7/wEAAAAAAAYAAAD7/wAAAAAAAAYAAAD7////AAAAAAYAAAD7//7/AAAAAAYAAAD8/wEAAAAAAAYAAAD//wQAAQAAAAAAAAD+/wQAAwAAAAAAAAD8/wQAAgAAAAAAAAD8/wMABAAAAAAAAAD9/wMAAwAAAAAAAAD+/wMAAgAAAAAAAAD//wMAAQAAAAAAAAD//wIAAQAAAAAAAAD+/wIAAgAAAAAAAAD9/wIAAQAAAAAAAAD8/wIAAwAAAAAAAAD9/wEAAQAAAAAAAAD+/wEABAAAAAAAAAD//wEAAwAAAAAAAAD//wAAAgAAAAAAAAD+/wAAAgAAAAAAAAD9/wAABAAAAAAAAAD8/wAAAgAAAAAAAAD8////AQAAAAAAAAD9////AwAAAAAAAAD+////BAAAAAAAAAD+//7/BAAAAAAAAAD9//7/AQAAAAAAAAD8//7/AwAAAAAAAAD9//3/AgAAAAAAAAD9//z/AQAAAAAAAAD9//v/AgAAAAAAAAD8//v/AwAAAAAAAAD8//z/BAAAAAAAAAD7//z/AgAAAAAAAAD7//v/AQAAAAAAAAA=")
+tile_set = SubResource("TileSet_fhjkk")
+
+[node name="TileMapLayerEdges" type="TileMapLayer" parent="." unique_id=446837623]
+z_index = 1
+position = Vector2(-128, 0)
+tile_map_data = PackedByteArray("AAD7/wUABQACAAIAAAAAAAUABQADAAIAAAD+//r/BQADAAEAAAD6//r/BQACAAEAAAD6//3/BQACAAIAAAD7//3/BQAGAAMAAAD8//3/BQABAAUAAAD6//v/BQAAAAAAAAD6//z/BQAAAAAAAAD+//v/BQAAAAAAAAD+//z/BQAAAAAAAAAAAAAABQAAAAAAAAAAAAEABQAAAAAAAAAAAAIABQAAAAAAAAAAAAMABQAAAAAAAAAAAAQABQAAAAAAAAD7/wIABQAAAAAAAAD7/wMABQAAAAAAAAD7/wQABQAAAAAAAAD7/wAABQAAAAAAAAD7////BQAAAAAAAAD7//7/BQAAAAAAAAD8/wUABQAAAAEAAAD9/wUABQAAAAEAAAD+/wUABQAAAAEAAAD//wUABQAAAAEAAAD7/wEABQAEAAMAAAD8/wEABQABAAUAAAAAAP//BQABAAMAAAD/////BQAGAAIAAAAAAP3/BQAHAAEAAAD///3/BQADAAMAAAD///7/BQABAAAAAAAAAP7/BQACAAAAAAD+//3/BQACAAIAAAD7//r/BQAAAAEAAAD8//r/BQAAAAEAAAD9//r/BQAAAAEAAAA=")
 tile_set = SubResource("TileSet_fhjkk")
 
 [node name="CharacterBody2D" parent="." unique_id=1028885159 instance=ExtResource("1_tio76")]
