@@ -50,6 +50,7 @@ func check_for_press():
 		off()
 
 func on():
+	SFX.play_once(self, SFX.switch_click)
 	print("switch is on!")
 	is_activated = true
 	a_sprite.play("on")

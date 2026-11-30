@@ -13,9 +13,13 @@ func _process(delta: float) -> void:
 	pass
 
 func _on_connection_on():
+	if impassable:
+		SFX.play_once(self, SFX.stone_door)
 	impassable = false
 	visible = false
 
 func _on_connection_off():
+	if !impassable:
+		SFX.play_once(self, SFX.stone_door)
 	impassable = true
 	visible = true

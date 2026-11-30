@@ -136,6 +136,7 @@ func spawn_fx(world_pos : Vector2, dir : Vector2, name : String = "default", att
 	return fx
 
 func cast_wind_around() -> void:
+	SFX.play_once(player, SFX.wind_around)
 	# Play one effect at the player's position.
 	spawn_fx(player.global_position, Vector2.ZERO, "wind_around", player)
 
@@ -171,6 +172,7 @@ func cast_wind_around() -> void:
 	#pass
 
 func cast_fire_around() -> void:
+	SFX.play_once(player, SFX.fire_around)
 	# Play one effect at the player's position.
 	spawn_fx(player.global_position, Vector2.ZERO, "fire_around", player)
 
@@ -210,6 +212,7 @@ func cast_fire_below() -> void:
 	player.get_fire()
 
 func cast_wind_there() -> void:
+	SFX.play_once(player, SFX.wind_there)
 	
 	var cell := SpellTypes.thereModifier(player.global_position, player.directions.get(player.facing))
 	var interactables := find_interactables_at(cell.pos)
@@ -223,6 +226,7 @@ func cast_wind_there() -> void:
 	#wind_sfx(cell.pos, cell.dir)
 
 func cast_fire_there() -> void:
+	SFX.play_once(player, SFX.fire_there)
 	var fire : Interactable = fireball.instantiate()
 	fire.global_position = player.global_position
 	fire.rotation = player.directions.get(player.facing).angle()

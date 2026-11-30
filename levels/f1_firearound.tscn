@@ -539,9 +539,6 @@ position = Vector2(-184, -96)
 [node name="PushableWall11" parent="." unique_id=947008211 instance=ExtResource("8_jv8y6")]
 position = Vector2(-184, 32)
 
-[node name="PushableWall8" parent="." unique_id=1227895252 instance=ExtResource("8_jv8y6")]
-position = Vector2(-120, -32)
-
 [node name="PushableWall9" parent="." unique_id=926475466 instance=ExtResource("8_jv8y6")]
 position = Vector2(-120, 32)
 
