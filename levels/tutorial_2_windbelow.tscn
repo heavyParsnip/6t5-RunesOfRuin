@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://20p67equkyj1" path="res://scripts/player/player.tscn" id="1_apd77"]
 [ext_resource type="PackedScene" uid="uid://bm4rbu2byf5l3" path="res://scripts/interactables/pit.tscn" id="3_tkj64"]
 [ext_resource type="PackedScene" uid="uid://2l2p1tycgy2q" path="res://scripts/interactables/level_exit.tscn" id="4_k4nvq"]
+[ext_resource type="PackedScene" uid="uid://jmfoscpppt5t" path="res://ui/tile_map_layer_edges.tscn" id="5_1r6oi"]
 [ext_resource type="Texture2D" uid="uid://dwe0dnanb2j1p" path="res://Assets/Floor/floor_1.png" id="5_k4nvq"]
 [ext_resource type="PackedScene" uid="uid://cncpag0xnkhu6" path="res://scripts/interactables/wall.tscn" id="5_vqfuf"]
 [ext_resource type="Texture2D" uid="uid://b4wdjxqovjfiw" path="res://Assets/Floor/floor_2.png" id="6_vqfuf"]
@@ -397,6 +398,12 @@ position = Vector2(-352, 352)
 [node name="Wall55" parent="Walls" unique_id=1368120045 instance=ExtResource("5_vqfuf")]
 position = Vector2(-288, 416)
 
+[node name="Wall56" parent="Walls" unique_id=1823622871 instance=ExtResource("5_vqfuf")]
+position = Vector2(-224, 416)
+
+[node name="Wall57" parent="Walls" unique_id=1991613507 instance=ExtResource("5_vqfuf")]
+position = Vector2(-352, 416)
+
 [node name="Wall53" parent="Walls" unique_id=2111873085 instance=ExtResource("5_vqfuf")]
 position = Vector2(-224, 352)
 
@@ -421,7 +428,7 @@ position = Vector2(32, -288)
 [node name="Wall77" parent="Walls" unique_id=1850618343 instance=ExtResource("5_vqfuf")]
 position = Vector2(96, -288)
 
-[node name="Wall78" parent="Walls" unique_id=1823622871 instance=ExtResource("5_vqfuf")]
+[node name="Wall78" parent="Walls" unique_id=314313289 instance=ExtResource("5_vqfuf")]
 position = Vector2(160, -288)
 
 [node name="Wall79" parent="Walls" unique_id=371545272 instance=ExtResource("5_vqfuf")]
@@ -532,6 +539,10 @@ position = Vector2(-80, 0)
 [node name="level_exit" parent="." unique_id=272109281 instance=ExtResource("4_k4nvq")]
 position = Vector2(0, -32)
 next_level_path = "uid://b118258esilw6"
+
+[node name="TileMapLayerEdges" parent="." unique_id=337878273 instance=ExtResource("5_1r6oi")]
+position = Vector2(-32, 0)
+tile_map_data = PackedByteArray("AAD3/wQAAgACAAIAAAD5/wYAAgACAAIAAAD3//v/AgACAAEAAAD7/wYAAgADAAIAAAACAAQAAgADAAIAAAACAPv/AgADAAEAAAD5/wQAAgADAAEAAAD7/wQAAgACAAEAAAD6/wYAAgAAAAEAAAD8/wQAAgAAAAEAAAD9/wQAAgAAAAEAAAD+/wQAAgAAAAEAAAD//wQAAgAAAAEAAAAAAAQAAgAAAAEAAAABAAQAAgAAAAEAAAABAPv/AgAAAAEAAAAAAPv/AgAAAAEAAAD///v/AgAAAAEAAAD+//v/AgAAAAEAAAD9//v/AgAAAAEAAAD8//v/AgAAAAEAAAD7//v/AgAAAAEAAAD6//v/AgAAAAEAAAD5//v/AgAAAAEAAAD4//v/AgAAAAEAAAD4/wQAAgAAAAEAAAD3/wMAAgAAAAAAAAD3/wIAAgAAAAAAAAD3/wEAAgAAAAAAAAD3/wAAAgAAAAAAAAD3////AgAAAAAAAAD3//7/AgAAAAAAAAD3//3/AgAAAAAAAAD3//z/AgAAAAAAAAACAPz/AgAAAAAAAAACAP3/AgAAAAAAAAACAP7/AgAAAAAAAAACAP//AgAAAAAAAAACAAAAAgAAAAAAAAACAAEAAgAAAAAAAAACAAIAAgAAAAAAAAACAAMAAgAAAAAAAAD7/wUAAgAAAAAAAAD5/wUAAgAAAAAAAAA=")
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=2103959822]
 z_index = -1

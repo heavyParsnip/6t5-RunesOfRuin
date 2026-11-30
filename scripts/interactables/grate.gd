@@ -10,9 +10,13 @@ func _ready() -> void:
 		connected_to.connect("deactivated", _on_connection_off)
 
 func _on_connection_on():
+	if impassable:
+		SFX.play_once(self, SFX.grate_slide)
 	impassable = false
 	visible = false
+	collider.set_deferred("disabled", true)
 
 func _on_connection_off():
 	impassable = true
 	visible = true
+	collider.set_deferred("disabled", false)

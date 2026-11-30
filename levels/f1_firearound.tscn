@@ -7,9 +7,10 @@
 [ext_resource type="Texture2D" uid="uid://clxbve3restq3" path="res://Assets/Floor/floor_3.png" id="5_jv8y6"]
 [ext_resource type="Texture2D" uid="uid://bmp8y7cnl4fyx" path="res://Assets/Floor/floor_4.png" id="6_dyby2"]
 [ext_resource type="PackedScene" uid="uid://b2yf8adijh03m" path="res://ui/spell_journal_ui.tscn" id="7_4cm0k"]
+[ext_resource type="Texture2D" uid="uid://d4c5wbnaswuib" path="res://Assets/Wall Tiles/wall_edges_sheet.png" id="7_jy3s5"]
 [ext_resource type="PackedScene" uid="uid://cncpag0xnkhu6" path="res://scripts/interactables/wall.tscn" id="8_cp3lq"]
 [ext_resource type="PackedScene" uid="uid://yb5hgwx3nse8" path="res://scripts/interactables/pushable_wall.tscn" id="8_jv8y6"]
-[ext_resource type="PackedScene" uid="uid://bedhx0adurjac" path="res://scripts/interactables/grate.tscn" id="9_dyby2"]
+[ext_resource type="PackedScene" uid="uid://dhhte3xbvpxc8" path="res://scripts/interactables/grate.tscn" id="9_dyby2"]
 [ext_resource type="PackedScene" uid="uid://2l2p1tycgy2q" path="res://scripts/interactables/level_exit.tscn" id="10_4cm0k"]
 [ext_resource type="PackedScene" uid="uid://d4cowsdoa57i" path="res://scripts/interactables/torch.tscn" id="12_dyby2"]
 [ext_resource type="PackedScene" uid="uid://s88nmd5o6y7w" path="res://scripts/level_select.tscn" id="13_4cm0k"]
@@ -309,6 +310,78 @@ sources/2 = SubResource("TileSetAtlasSource_olf46")
 sources/3 = SubResource("TileSetAtlasSource_efbd8")
 sources/4 = SubResource("TileSetAtlasSource_02tyl")
 
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yx654"]
+texture = ExtResource("7_jy3s5")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+7:1/0 = 0
+6:1/0 = 0
+5:1/0 = 0
+4:1/0 = 0
+3:1/0 = 0
+2:1/0 = 0
+1:1/0 = 0
+0:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+7:3/0 = 0
+7:4/0 = 0
+6:4/0 = 0
+5:4/0 = 0
+4:4/0 = 0
+3:4/0 = 0
+2:3/0 = 0
+1:3/0 = 0
+0:3/0 = 0
+0:4/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+2:4/0 = 0
+1:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+2:6/0 = 0
+1:6/0 = 0
+0:6/0 = 0
+4:5/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+7:7/0 = 0
+6:7/0 = 0
+5:7/0 = 0
+4:7/0 = 0
+3:7/0 = 0
+2:7/0 = 0
+1:7/0 = 0
+0:7/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_je181"]
+tile_size = Vector2i(64, 64)
+sources/2 = SubResource("TileSetAtlasSource_yx654")
+
 [node name="root" type="Node2D" unique_id=932041039]
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=124144070]
@@ -324,6 +397,12 @@ z_index = -1
 position = Vector2(-88, 0)
 tile_map_data = PackedByteArray("AAD5////AQAAAAAAAAD4/wEAAAAAAAYAAAD4/wAAAAAAAAYAAAD4////AAAAAAYAAAD4//7/AAAAAAYAAAD4//3/AAAAAAYAAAD5//3/AAAAAAYAAAD6//3/AAAAAAYAAAD7//3/AAAAAAYAAAD8//3/AAAAAAYAAAD9//3/AAAAAAYAAAD+//3/AAAAAAYAAAD///3/AAAAAAYAAAAAAP3/AAAAAAYAAAABAP3/AAAAAAYAAAACAP3/AAAAAAYAAAADAP3/AAAAAAYAAAADAP7/AAAAAAYAAAADAP//AAAAAAYAAAADAAAAAAAAAAYAAAADAAEAAAAAAAYAAAACAAEAAAAAAAYAAAABAAEAAAAAAAYAAAAAAAEAAAAAAAYAAAD//wEAAAAAAAYAAAD+/wEAAAAAAAYAAAD9/wEAAAAAAAYAAAD8/wEAAAAAAAYAAAD7/wEAAAAAAAYAAAD6/wEAAAAAAAYAAAD5/wEAAAAAAAYAAAAAAAAAAAAAAAYAAAAAAP7/AAAAAAYAAAD5//7/AQAAAAAAAAD6//7/AQAAAAAAAAD6////AgAAAAAAAAD5/wAAAwAAAAAAAAD6/wAAAQAAAAAAAAD7/wAAAgAAAAAAAAD7////BAAAAAAAAAD7//7/AQAAAAAAAAD8/wAABAAAAAAAAAD8////AQAAAAAAAAD8//7/AwAAAAAAAAD9//7/AgAAAAAAAAD9////AwAAAAAAAAD9/wAAAQAAAAAAAAD+/wAAAgAAAAAAAAD+////AQAAAAAAAAD+//7/AwAAAAAAAAD///7/AwAAAAAAAAD/////BAAAAAAAAAD//wAAAQAAAAAAAAAAAP//AgAAAAAAAAABAP//AQAAAAAAAAACAP//AQAAAAAAAAACAP7/AgAAAAAAAAABAP7/AwAAAAAAAAABAAAAAgAAAAAAAAACAAAABAAAAAAAAAA=")
 tile_set = SubResource("TileSet_fhjkk")
+
+[node name="TileMapLayerEdges" type="TileMapLayer" parent="." unique_id=1852648143]
+z_index = 1
+position = Vector2(-152, 0)
+tile_map_data = PackedByteArray("AAD5/wEAAgACAAIAAAD5//3/AgACAAEAAAAEAP3/AgADAAEAAAAEAAEAAgADAAIAAAABAAEAAgAGAAQAAAABAP3/AgAHAAMAAAABAP7/AgABAAYAAAABAAAAAgAAAAUAAAADAAEAAgAAAAEAAAACAAEAAgAAAAEAAAAAAAEAAgAAAAEAAAD//wEAAgAAAAEAAAD+/wEAAgAAAAEAAAD9/wEAAgAAAAEAAAD8/wEAAgAAAAEAAAD7/wEAAgAAAAEAAAD6/wEAAgAAAAEAAAD6//3/AgAAAAEAAAD7//3/AgAAAAEAAAD8//3/AgAAAAEAAAD9//3/AgAAAAEAAAD+//3/AgAAAAEAAAD///3/AgAAAAEAAAAAAP3/AgAAAAEAAAACAP3/AgAAAAEAAAADAP3/AgAAAAEAAAD5//7/AgAAAAAAAAD5////AgAAAAAAAAD5/wAAAgAAAAAAAAAEAP7/AgAAAAAAAAAEAP//AgAAAAAAAAAEAAAAAgAAAAAAAAA=")
+tile_set = SubResource("TileSet_je181")
 
 [node name="Walls" type="Node2D" parent="." unique_id=888642025]
 position = Vector2(-24, 0)
@@ -459,9 +538,6 @@ position = Vector2(-184, -96)
 
 [node name="PushableWall11" parent="." unique_id=947008211 instance=ExtResource("8_jv8y6")]
 position = Vector2(-184, 32)
-
-[node name="PushableWall8" parent="." unique_id=1227895252 instance=ExtResource("8_jv8y6")]
-position = Vector2(-120, -32)
 
 [node name="PushableWall9" parent="." unique_id=926475466 instance=ExtResource("8_jv8y6")]
 position = Vector2(-120, 32)
