@@ -32,14 +32,31 @@ func check_for_press():
 		if hit is CharacterBody2D and !hit.floating:
 			win_level()
 
-func win_level():
-	# If another level exists, advance to it
+var transitioning := false
+
+
+func win_level() -> void:
+	if transitioning or not next_level_path:
+		return
+
+	transitioning = true
 	print("level complete!")
-	if next_level_path:
-		FadeScreen.transition()
-		var tree = get_tree() # weird thing
-		await FadeScreen.on_transition_finished
-		tree.change_scene_to_file(next_level_path)
+#	if next_level_path:
+#		FadeScreen.transition()
+#		var tree = get_tree() # weird thing
+#		await FadeScreen.on_transition_finished
+#		tree.change_scene_to_file(next_level_path)
+
+	# Fade the current level to black.
+	FadeScreen.transition()
+	await FadeScreen.on_transition_finished
+
+	# Switch scenes while the screen is black.
+	var error := get_tree().change_scene_to_file(next_level_path)
+
+	if error != OK:
+		push_error("Could not load next scene: " + next_level_path)
+		transitioning = false
 
 func shape_query():
 	var query := PhysicsShapeQueryParameters2D.new()

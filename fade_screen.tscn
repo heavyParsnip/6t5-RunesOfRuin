@@ -57,6 +57,7 @@ _data = {
 }
 
 [node name="FadeScreen" type="CanvasLayer" unique_id=1450538604]
+layer = 100
 script = ExtResource("1_pparh")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1632437694]
