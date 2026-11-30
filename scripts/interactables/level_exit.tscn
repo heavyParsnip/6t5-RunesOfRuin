@@ -2,9 +2,74 @@
 
 [ext_resource type="Script" uid="uid://ccmc2qfcqayn" path="res://scripts/interactables/level_exit.gd" id="1_lugki"]
 [ext_resource type="Texture2D" uid="uid://bju4m23v7o25" path="res://Assets/Exit Door/Exit door.png" id="2_coa80"]
+[ext_resource type="Texture2D" uid="uid://66x21siho5vd" path="res://Assets/EXIT DOOR NEW！/ExitDoor.png" id="3_n4tbe"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qn476"]
 size = Vector2(64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c7w7t"]
+atlas = ExtResource("3_n4tbe")
+region = Rect2(0, 0, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nldaf"]
+atlas = ExtResource("3_n4tbe")
+region = Rect2(1024, 0, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w14gj"]
+atlas = ExtResource("3_n4tbe")
+region = Rect2(2048, 0, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gxuaa"]
+atlas = ExtResource("3_n4tbe")
+region = Rect2(0, 1024, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t4l3h"]
+atlas = ExtResource("3_n4tbe")
+region = Rect2(1024, 1024, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n4je0"]
+atlas = ExtResource("3_n4tbe")
+region = Rect2(2048, 1024, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7bwvr"]
+atlas = ExtResource("3_n4tbe")
+region = Rect2(0, 2048, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eyqx3"]
+atlas = ExtResource("3_n4tbe")
+region = Rect2(1024, 2048, 1024, 1024)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qn476"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c7w7t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nldaf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w14gj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gxuaa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t4l3h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n4je0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7bwvr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eyqx3")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]
 
 [node name="level_exit" type="Area2D" unique_id=272109281]
 script = ExtResource("1_lugki")
@@ -13,5 +78,13 @@ script = ExtResource("1_lugki")
 shape = SubResource("RectangleShape2D_qn476")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1745385999]
+visible = false
 scale = Vector2(0.08, 0.08)
 texture = ExtResource("2_coa80")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=768857062]
+position = Vector2(1, 1)
+scale = Vector2(0.15, 0.15)
+sprite_frames = SubResource("SpriteFrames_qn476")
+autoplay = "default"
+frame_progress = 0.8647129

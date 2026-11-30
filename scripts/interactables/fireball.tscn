@@ -1,32 +1,76 @@
 [gd_scene format=3 uid="uid://bwj0yfki5vc5u"]
 
 [ext_resource type="Script" uid="uid://bhx23ldvbciss" path="res://scripts/interactables/fireball.gd" id="1_svld5"]
-[ext_resource type="Texture2D" uid="uid://cnpy5tw86jemn" path="res://Assets/test/FireAnim/001.png" id="2_svld5"]
-[ext_resource type="Texture2D" uid="uid://ctv6au6sl77md" path="res://Assets/test/FireAnim/002.png" id="3_23jq1"]
-[ext_resource type="Texture2D" uid="uid://dqnxdjj36q8j4" path="res://Assets/test/FireAnim/003.png" id="4_76d1m"]
-[ext_resource type="Texture2D" uid="uid://cprb8vsk0wauw" path="res://Assets/test/FireAnim/004.png" id="5_bqg46"]
-[ext_resource type="Texture2D" uid="uid://bi3tpguu3jecd" path="res://Assets/test/FireAnim/005.png" id="6_7ewd1"]
+[ext_resource type="Texture2D" uid="uid://cuqon73jubcfe" path="res://Assets/Fire Ball/FireBall.png" id="2_u4agx"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_hr32u"]
 radius = 12.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_83nx2"]
+atlas = ExtResource("2_u4agx")
+region = Rect2(0, 0, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_le63o"]
+atlas = ExtResource("2_u4agx")
+region = Rect2(1024, 0, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k6w1m"]
+atlas = ExtResource("2_u4agx")
+region = Rect2(2048, 0, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_svld5"]
+atlas = ExtResource("2_u4agx")
+region = Rect2(0, 1024, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_23jq1"]
+atlas = ExtResource("2_u4agx")
+region = Rect2(1024, 1024, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_76d1m"]
+atlas = ExtResource("2_u4agx")
+region = Rect2(2048, 1024, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bqg46"]
+atlas = ExtResource("2_u4agx")
+region = Rect2(0, 2048, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7ewd1"]
+atlas = ExtResource("2_u4agx")
+region = Rect2(1024, 2048, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lhckm"]
+atlas = ExtResource("2_u4agx")
+region = Rect2(2048, 2048, 1024, 1024)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_05dv8"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_svld5")
+"texture": SubResource("AtlasTexture_83nx2")
 }, {
 "duration": 1.0,
-"texture": ExtResource("3_23jq1")
+"texture": SubResource("AtlasTexture_le63o")
 }, {
 "duration": 1.0,
-"texture": ExtResource("4_76d1m")
+"texture": SubResource("AtlasTexture_k6w1m")
 }, {
 "duration": 1.0,
-"texture": ExtResource("5_bqg46")
+"texture": SubResource("AtlasTexture_svld5")
 }, {
 "duration": 1.0,
-"texture": ExtResource("6_7ewd1")
+"texture": SubResource("AtlasTexture_23jq1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_76d1m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bqg46")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7ewd1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lhckm")
 }],
 "loop": 1,
 "name": &"default",
@@ -41,9 +85,11 @@ script = ExtResource("1_svld5")
 shape = SubResource("CircleShape2D_hr32u")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=77806395]
+rotation = 1.5707964
+scale = Vector2(0.12, 0.12)
 sprite_frames = SubResource("SpriteFrames_05dv8")
 autoplay = "default"
-frame_progress = 0.8374368
+frame_progress = 0.42351767
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1941477402]
 

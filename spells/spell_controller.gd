@@ -209,6 +209,17 @@ func cast_wind_below() -> void:
 		#i.get_spell(Element.WIND, cell.dir)
 
 func cast_fire_below() -> void:
+	
+	if !player.fiery:
+		var fx = spawn_fx(player.global_position, Vector2.ZERO, "fire_below_a", player)
+		fx.scale = Vector2(0.7,0.7)
+		await fx.sprite.animation_finished
+		fx.sprite.play("fire_below_b")
+	else:
+		for c in player.get_children():
+			if c is SpellFX:
+				c.queue_free()
+	
 	player.get_fire()
 
 func cast_wind_there() -> void:

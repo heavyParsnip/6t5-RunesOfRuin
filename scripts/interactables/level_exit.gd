@@ -41,6 +41,11 @@ func win_level() -> void:
 
 	transitioning = true
 	print("level complete!")
+#	if next_level_path:
+#		FadeScreen.transition()
+#		var tree = get_tree() # weird thing
+#		await FadeScreen.on_transition_finished
+#		tree.change_scene_to_file(next_level_path)
 
 	# Fade the current level to black.
 	FadeScreen.transition()

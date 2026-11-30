@@ -1,6 +1,6 @@
 class_name Torch extends Interactable
 
-@export var a_sprite : AnimatedSprite2D
+@onready var a_sprite : AnimatedSprite2D = $AnimatedSprite2D
 @export var burn_timer : Timer
 
 signal activated
@@ -24,14 +24,15 @@ func get_fire():
 	if !is_burning:
 		is_burning = true
 		SFX.play_once(self, SFX.torch_burn)
-		a_sprite.play("burning")
+		a_sprite.play("ignite")
+		await a_sprite.animation_finished
+		a_sprite.play("burn")
 		burn_timer.start()
 		activated.emit()
 
 func extinguish():
 	is_burning = false
 	a_sprite.play("default")
-	a_sprite.scale = Vector2(1.0, 1.0)
 	deactivated.emit()
 
 func _on_burn_timer_timeout():
