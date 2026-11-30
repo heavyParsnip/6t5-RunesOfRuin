@@ -598,7 +598,7 @@ current_level = 9
 
 [node name="level_exit" parent="." unique_id=272109281 instance=ExtResource("10_jvo8s")]
 position = Vector2(137, -1)
-next_level_path = "uid://cssyccy4bmkyp"
+next_level_path = "uid://bkplx31sb476w"
 
 [node name="LeyLine1" parent="." unique_id=612888537 node_paths=PackedStringArray("betweens", "other_end") instance=ExtResource("11_xcbjn")]
 position = Vector2(-247.00003, 62.99997)
