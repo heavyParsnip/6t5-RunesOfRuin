@@ -51,6 +51,8 @@ func _ready():
 	#sprite.global_position.y = global_position.y
 	sprite.material.set_shader_parameter("onoff", 0.0)
 	
+	SFX.set_loop(self, &"FireBelowAudio", SFX.fire_below, fiery)
+
 	# set up reset timer
 	reset_timer.wait_time = hold_time
 	reset_timer.one_shot = true
@@ -124,6 +126,8 @@ func move(dir):
 	# set up signal for when movement finishes, so that game does not accept new movement inputs until current is done
 	move_tween.finished.connect(_on_move_tween_finished)
 	
+	if !floating:
+		SFX.play_once(self, SFX.player_step)
 	moved.emit()
 
 func raycast_query(
@@ -163,12 +167,16 @@ func get_wind(dir : Vector2):
 		sprite.global_position.y = global_position.y
 		sprite.material.set_shader_parameter("onoff", 0.0)
 
+	SFX.set_loop(self, &"WindBelowAudio", SFX.wind_below, floating)
+
 func get_fire():
 	if !fiery:
 		fiery = true
 	elif fiery:
 		fiery = false
 		sprite.modulate = Color(1.0, 1.0, 1.0)
+
+	SFX.set_loop(self, &"FireBelowAudio", SFX.fire_below, fiery)
 
 func reset_level():
 	print("Resetting level...")

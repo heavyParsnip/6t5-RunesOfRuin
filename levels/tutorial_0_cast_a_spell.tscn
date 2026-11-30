@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://dwe0dnanb2j1p" path="res://Assets/Floor/floor_1.png" id="6_01vp1"]
 [ext_resource type="Texture2D" uid="uid://dwsfflpagmnl8" path="res://Assets/test/Tilesheet/tilesheet_complete.png" id="7_kd3so"]
 [ext_resource type="Texture2D" uid="uid://b4wdjxqovjfiw" path="res://Assets/Floor/floor_2.png" id="7_lanhn"]
+[ext_resource type="PackedScene" uid="uid://jmfoscpppt5t" path="res://ui/tile_map_layer_edges.tscn" id="7_q31rv"]
 [ext_resource type="PackedScene" uid="uid://bwwihr0lmxkgt" path="res://ui/tutorial_ui_1.tscn" id="8_ncxiq"]
 [ext_resource type="Texture2D" uid="uid://clxbve3restq3" path="res://Assets/Floor/floor_3.png" id="8_q31rv"]
 [ext_resource type="Texture2D" uid="uid://bmp8y7cnl4fyx" path="res://Assets/Floor/floor_4.png" id="9_ejqd3"]
@@ -315,36 +316,108 @@ sources/4 = SubResource("TileSetAtlasSource_1vncn")
 
 [node name="CharacterBody2D" parent="." unique_id=1028885159 instance=ExtResource("1_k3ueh")]
 position = Vector2(-224, 224)
+sprite_init_pos = null
+facing = null
+fiery = null
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=2103959822]
+z_index = -1
+position = Vector2(-384, 0)
+tile_map_data = PackedByteArray("AAAAAPv/AAAAAAYAAAABAPv/AAAAAAYAAAACAPv/AAAAAAYAAAADAPv/AAAAAAYAAAAEAPv/AAAAAAYAAAAEAAQAAAAAAAYAAAADAAQAAAAAAAYAAAACAAQAAAAAAAYAAAABAAQAAAAAAAYAAAAAAAQAAAAAAAYAAAD//wQAAAAAAAYAAAD//wIAAAAAAAYAAAD//wEAAAAAAAYAAAD//wAAAAAAAAYAAAD/////AAAAAAYAAAD///7/AAAAAAYAAAD///3/AAAAAAYAAAD///z/AAAAAAYAAAAAAPz/AgAAAAAAAAAAAP3/AwAAAAAAAAAAAP7/AwAAAAAAAAAAAP//AQAAAAAAAAAAAAAAAQAAAAAAAAAAAAEAAgAAAAAAAAD//wMAAAAAAAYAAAABAAEABAAAAAAAAAABAAAAAwAAAAAAAAABAP//AQAAAAAAAAABAP7/AgAAAAAAAAABAP3/AQAAAAAAAAABAPz/BAAAAAAAAAACAPz/AwAAAAAAAAACAP3/BAAAAAAAAAACAP7/AQAAAAAAAAACAP//AQAAAAAAAAACAAAAAQAAAAAAAAACAAEAAQAAAAAAAAADAAEAAwAAAAAAAAADAAAAAQAAAAAAAAADAP//AwAAAAAAAAADAP7/AQAAAAAAAAADAP3/AgAAAAAAAAADAPz/AgAAAAAAAAAEAPz/BAAAAAAAAAAEAP//BAAAAAAAAAAEAAAAAgAAAAAAAAAEAAEAAQAAAAAAAAAEAP3/AQAAAAAAAAAEAP7/AwAAAAAAAAAFAP7/AAAAAAYAAAAFAP3/AAAAAAYAAAAFAPz/AAAAAAYAAAAFAAQAAAAAAAYAAAAFAAMAAAAAAAYAAAAFAAIAAAAAAAYAAAAFAAEAAAAAAAYAAAAFAAAAAAAAAAYAAAAFAP//AAAAAAYAAAACAAMAAAAAAAcAAAABAAMAAQAAAAAAAAAAAAMAAwAAAAAAAAAAAAIABAAAAAAAAAABAAIAAgAAAAAAAAACAAIABAAAAAAAAAADAAIAAwAAAAAAAAAEAAIAAgAAAAAAAAAEAAMABAAAAAAAAAADAAMAAQAAAAAAAAA=")
+tile_set = SubResource("TileSet_5i273")
+
+[node name="TileMapLayerEdges" parent="." unique_id=337878273 instance=ExtResource("7_q31rv")]
+tile_map_data = PackedByteArray("AAD5/wQAAgACAAIAAAD//wQAAgADAAIAAAD///v/AgADAAEAAAD5//v/AgACAAEAAAD5//z/AgAAAAAAAAD5//3/AgAAAAAAAAD5//7/AgAAAAAAAAD5////AgAAAAAAAAD5/wAAAgAAAAAAAAD5/wEAAgAAAAAAAAD5/wIAAgAAAAAAAAD5/wMAAgAAAAAAAAD///z/AgAAAAAAAAD///3/AgAAAAAAAAD///7/AgAAAAAAAAD/////AgAAAAAAAAD//wAAAgAAAAAAAAD//wEAAgAAAAAAAAD//wIAAgAAAAAAAAD//wMAAgAAAAAAAAD6/wQAAgAAAAEAAAD7/wQAAgAAAAEAAAD8/wQAAgAAAAEAAAD9/wQAAgAAAAEAAAD+/wQAAgAAAAEAAAD6//v/AgAAAAEAAAD7//v/AgAAAAEAAAD8//v/AgAAAAEAAAD9//v/AgAAAAEAAAD+//v/AgAAAAEAAAA=")
 
 [node name="PushableWall" parent="." unique_id=741833010 instance=ExtResource("2_qwchh")]
 position = Vector2(-224, -32)
+move_block_mask = null
+move_duration = null
+impassable = null
+moveable = null
+onground = null
+is_burning = null
 
 [node name="PushableWall6" parent="." unique_id=1823622871 instance=ExtResource("2_qwchh")]
 position = Vector2(-352, 224)
+move_block_mask = null
+move_duration = null
+impassable = null
+moveable = null
+onground = null
+is_burning = null
 
 [node name="PushableWall7" parent="." unique_id=105908780 instance=ExtResource("2_qwchh")]
 position = Vector2(-288, 160)
+move_block_mask = null
+move_duration = null
+impassable = null
+moveable = null
+onground = null
+is_burning = null
 
 [node name="PushableWall8" parent="." unique_id=932459576 instance=ExtResource("2_qwchh")]
 position = Vector2(-160, 160)
+move_block_mask = null
+move_duration = null
+impassable = null
+moveable = null
+onground = null
+is_burning = null
 
 [node name="PushableWall9" parent="." unique_id=422192368 instance=ExtResource("2_qwchh")]
 position = Vector2(-96, 224)
+move_block_mask = null
+move_duration = null
+impassable = null
+moveable = null
+onground = null
+is_burning = null
 
 [node name="PushableWall10" parent="." unique_id=541487286 instance=ExtResource("2_qwchh")]
 position = Vector2(-224, 96)
+move_block_mask = null
+move_duration = null
+impassable = null
+moveable = null
+onground = null
+is_burning = null
 
 [node name="PushableWall2" parent="." unique_id=1947147048 instance=ExtResource("2_qwchh")]
 position = Vector2(-288, -96)
+move_block_mask = null
+move_duration = null
+impassable = null
+moveable = null
+onground = null
+is_burning = null
 
 [node name="PushableWall3" parent="." unique_id=1441260042 instance=ExtResource("2_qwchh")]
 position = Vector2(-352, -160)
+move_block_mask = null
+move_duration = null
+impassable = null
+moveable = null
+onground = null
+is_burning = null
 
 [node name="PushableWall4" parent="." unique_id=1994433394 instance=ExtResource("2_qwchh")]
 position = Vector2(-160, -96)
+move_block_mask = null
+move_duration = null
+impassable = null
+moveable = null
+onground = null
+is_burning = null
 
 [node name="PushableWall5" parent="." unique_id=1833287925 instance=ExtResource("2_qwchh")]
 position = Vector2(-96, -160)
+move_block_mask = null
+move_duration = null
+impassable = null
+moveable = null
+onground = null
+is_burning = null
 
 [node name="level_exit" parent="." unique_id=1687013650 instance=ExtResource("4_lanhn")]
 position = Vector2(-224, -160)
@@ -416,6 +489,12 @@ position = Vector2(-288, -224)
 [node name="Wall84" parent="Walls" unique_id=1921942503 instance=ExtResource("5_q31rv")]
 position = Vector2(-224, -288)
 
+[node name="Wall87" parent="Walls" unique_id=1106850209 instance=ExtResource("5_q31rv")]
+position = Vector2(-288, -288)
+
+[node name="Wall92" parent="Walls" unique_id=460842552 instance=ExtResource("5_q31rv")]
+position = Vector2(96, -288)
+
 [node name="Wall85" parent="Walls" unique_id=658632147 instance=ExtResource("5_q31rv")]
 position = Vector2(-160, -288)
 
@@ -441,12 +520,6 @@ position = Vector2(96, 224)
 position = Vector2(-288, 32)
 
 [node name="SFX" type="Node2D" parent="." unique_id=1350976240]
-
-[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=2103959822]
-z_index = -1
-position = Vector2(-384, 0)
-tile_map_data = PackedByteArray("AAAAAPv/AAAAAAYAAAABAPv/AAAAAAYAAAACAPv/AAAAAAYAAAADAPv/AAAAAAYAAAAEAPv/AAAAAAYAAAAEAAQAAAAAAAYAAAADAAQAAAAAAAYAAAACAAQAAAAAAAYAAAABAAQAAAAAAAYAAAAAAAQAAAAAAAYAAAD//wQAAAAAAAYAAAD//wIAAAAAAAYAAAD//wEAAAAAAAYAAAD//wAAAAAAAAYAAAD/////AAAAAAYAAAD///7/AAAAAAYAAAD///3/AAAAAAYAAAD///z/AAAAAAYAAAAAAPz/AgAAAAAAAAAAAP3/AwAAAAAAAAAAAP7/AwAAAAAAAAAAAP//AQAAAAAAAAAAAAAAAQAAAAAAAAAAAAEAAgAAAAAAAAD//wMAAAAAAAYAAAABAAEABAAAAAAAAAABAAAAAwAAAAAAAAABAP//AQAAAAAAAAABAP7/AgAAAAAAAAABAP3/AQAAAAAAAAABAPz/BAAAAAAAAAACAPz/AwAAAAAAAAACAP3/BAAAAAAAAAACAP7/AQAAAAAAAAACAP//AQAAAAAAAAACAAAAAQAAAAAAAAACAAEAAQAAAAAAAAADAAEAAwAAAAAAAAADAAAAAQAAAAAAAAADAP//AwAAAAAAAAADAP7/AQAAAAAAAAADAP3/AgAAAAAAAAADAPz/AgAAAAAAAAAEAPz/BAAAAAAAAAAEAP//BAAAAAAAAAAEAAAAAgAAAAAAAAAEAAEAAQAAAAAAAAAEAP3/AQAAAAAAAAAEAP7/AwAAAAAAAAAFAP7/AAAAAAYAAAAFAP3/AAAAAAYAAAAFAPz/AAAAAAYAAAAFAAQAAAAAAAYAAAAFAAMAAAAAAAYAAAAFAAIAAAAAAAYAAAAFAAEAAAAAAAYAAAAFAAAAAAAAAAYAAAAFAP//AAAAAAYAAAACAAMAAAAAAAcAAAABAAMAAQAAAAAAAAAAAAMAAwAAAAAAAAAAAAIABAAAAAAAAAABAAIAAgAAAAAAAAACAAIABAAAAAAAAAADAAIAAwAAAAAAAAAEAAIAAgAAAAAAAAAEAAMABAAAAAAAAAADAAMAAQAAAAAAAAA=")
-tile_set = SubResource("TileSet_5i273")
 
 [node name="ControlTutorialUI" parent="." unique_id=142106021 instance=ExtResource("8_ncxiq")]
 visible = false

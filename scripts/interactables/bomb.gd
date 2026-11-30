@@ -6,6 +6,7 @@ class_name Bomb extends Interactable
 @onready var a_sprite = $AnimatedSprite2D
 @onready var boom = $boom
 var pushed := false
+var exploding := false
 
 
 # Called when the node enters the scene tree for the first time.
@@ -26,13 +27,18 @@ func get_fire():
 	pass
 
 func explode():
+	if exploding:
+		return
+	exploding = true
+	SFX.play_once(self, SFX.bomb_explosion)
 	var interactables : Array[Interactable]
 	
 	for dir in G.DIRECTIONS:
 		interactables.append_array(find_interactables_at(global_position + dir * radius * G.TILE_SIZE))
 	
 	for i in interactables:
-		if i is Rock:
+		if i is Rock and !i.is_queued_for_deletion():
+			SFX.play_once(i, SFX.rock_break)
 			i.queue_free()
 	boom.play("boom")
 	a_sprite.visible = false

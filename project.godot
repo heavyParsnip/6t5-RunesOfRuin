@@ -18,6 +18,8 @@ config/icon="res://icon.svg"
 [autoload]
 
 G="*uid://bx27smk6ssta5"
+FadeScreen="*uid://c0pykf3sn1c0w"
+SFX="*res://audio/SFX.tscn"
 
 [display]
 
@@ -123,5 +125,6 @@ prev_level={
 
 [rendering]
 
+textures/canvas_textures/default_texture_filter=0
 rendering_device/driver.windows="d3d12"
 environment/defaults/default_clear_color=Color(0.1254902, 0.28235295, 0.29803923, 1)

@@ -3,11 +3,13 @@
 [ext_resource type="Script" uid="uid://vl5d7ut22l6v" path="res://ui/journal.gd" id="1_affel"]
 [ext_resource type="Texture2D" uid="uid://db3a5scr2w0r4" path="res://Assets/runes/WIND.png" id="2_5jn5y"]
 [ext_resource type="Shader" uid="uid://bxuw7phb8qlba" path="res://scripts/player/runefloat.gdshader" id="2_oap4u"]
-[ext_resource type="Texture2D" uid="uid://rqb0gq0itskr" path="res://Assets/UI/U I.png" id="4_bg5ji"]
+[ext_resource type="Texture2D" uid="uid://do0iqeajti54a" path="res://Assets/UI/U I.png" id="4_bg5ji"]
 [ext_resource type="Texture2D" uid="uid://b1yid7o0xc15u" path="res://Assets/runes/FIRE.png" id="4_lgl1s"]
 [ext_resource type="Texture2D" uid="uid://bpq1wlopk0sl1" path="res://Assets/runes/AROUND.png" id="5_xu8wh"]
 [ext_resource type="Texture2D" uid="uid://dqktkd7vntf3f" path="res://Assets/runes/BELOW.png" id="6_bdgml"]
 [ext_resource type="Texture2D" uid="uid://duckk5jgw4stn" path="res://Assets/runes/THERE.png" id="7_eyjyi"]
+[ext_resource type="Texture2D" uid="uid://bf17sv70n7eph" path="res://Assets/runes/CAST.png" id="8_bdgml"]
+[ext_resource type="FontFile" uid="uid://dcrv1ggcb57i1" path="res://ui/fonts/Heorot-4rLK.ttf" id="10_eyjyi"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_qn476"]
 shader = ExtResource("2_oap4u")
@@ -384,24 +386,28 @@ expand_icon = true
 modulate = Color(0.31, 1, 0.862, 1)
 texture_filter = 1
 layout_mode = 0
-offset_left = 256.0
-offset_top = 384.0
-offset_right = 320.0
-offset_bottom = 448.0
-text = "CAST"
+offset_left = 220.00003
+offset_top = 440.00003
+offset_right = 316.00003
+offset_bottom = 536.0
+rotation = -0.7853982
+icon = ExtResource("8_bdgml")
+icon_alignment = 1
+expand_icon = true
 
 [node name="HackyAssHboxContainer" type="HBoxContainer" parent="." unique_id=449868891]
 custom_maximum_size = Vector2(400, -1)
 layout_mode = 0
-offset_left = 120.0
-offset_top = 568.0
-offset_right = 457.0
-offset_bottom = 602.0
+offset_left = 136.0
+offset_top = 560.0
+offset_right = 441.0
+offset_bottom = 594.0
 
 [node name="H" type="RichTextLabel" parent="HackyAssHboxContainer" unique_id=290650838]
 material = SubResource("ShaderMaterial_qn476")
 layout_mode = 2
 theme_override_colors/default_color = Color(0.19215687, 0.7058824, 0.74509805, 1)
+theme_override_fonts/normal_font = ExtResource("10_eyjyi")
 theme_override_font_sizes/normal_font_size = 24
 text = "H"
 fit_content = true
@@ -411,6 +417,7 @@ scroll_active = false
 material = SubResource("ShaderMaterial_5jn5y")
 layout_mode = 2
 theme_override_colors/default_color = Color(0.19215687, 0.7058824, 0.74509805, 1)
+theme_override_fonts/normal_font = ExtResource("10_eyjyi")
 theme_override_font_sizes/normal_font_size = 24
 text = "O"
 fit_content = true
@@ -420,6 +427,7 @@ scroll_active = false
 material = SubResource("ShaderMaterial_8o28x")
 layout_mode = 2
 theme_override_colors/default_color = Color(0.19215687, 0.7058824, 0.74509805, 1)
+theme_override_fonts/normal_font = ExtResource("10_eyjyi")
 theme_override_font_sizes/normal_font_size = 24
 text = "L"
 fit_content = true
@@ -429,6 +437,7 @@ scroll_active = false
 material = SubResource("ShaderMaterial_lgl1s")
 layout_mode = 2
 theme_override_colors/default_color = Color(0.19215687, 0.7058824, 0.74509805, 1)
+theme_override_fonts/normal_font = ExtResource("10_eyjyi")
 theme_override_font_sizes/normal_font_size = 24
 text = "D"
 fit_content = true
@@ -437,18 +446,21 @@ scroll_active = false
 [node name="SP6" type="RichTextLabel" parent="HackyAssHboxContainer" unique_id=1181818311]
 layout_mode = 2
 theme_override_colors/default_color = Color(0.19215687, 0.7058824, 0.74509805, 1)
+theme_override_fonts/normal_font = ExtResource("10_eyjyi")
 fit_content = true
 scroll_active = false
 
 [node name="SP7" type="RichTextLabel" parent="HackyAssHboxContainer" unique_id=1820387751]
 layout_mode = 2
 theme_override_colors/default_color = Color(0.19215687, 0.7058824, 0.74509805, 1)
+theme_override_fonts/normal_font = ExtResource("10_eyjyi")
 fit_content = true
 scroll_active = false
 
 [node name="SP8" type="RichTextLabel" parent="HackyAssHboxContainer" unique_id=1232196621]
 layout_mode = 2
 theme_override_colors/default_color = Color(0.19215687, 0.7058824, 0.74509805, 1)
+theme_override_fonts/normal_font = ExtResource("10_eyjyi")
 fit_content = true
 scroll_active = false
 
@@ -456,6 +468,7 @@ scroll_active = false
 material = SubResource("ShaderMaterial_bdgml")
 layout_mode = 2
 theme_override_colors/default_color = Color(0.19215687, 0.7058824, 0.74509805, 1)
+theme_override_fonts/normal_font = ExtResource("10_eyjyi")
 theme_override_font_sizes/normal_font_size = 24
 text = "["
 fit_content = true
@@ -465,6 +478,7 @@ scroll_active = false
 material = SubResource("ShaderMaterial_eyjyi")
 layout_mode = 2
 theme_override_colors/default_color = Color(0.19215687, 0.7058824, 0.74509805, 1)
+theme_override_fonts/normal_font = ExtResource("10_eyjyi")
 theme_override_font_sizes/normal_font_size = 24
 text = "R"
 fit_content = true
@@ -474,6 +488,7 @@ scroll_active = false
 material = SubResource("ShaderMaterial_trpk4")
 layout_mode = 2
 theme_override_colors/default_color = Color(0.19215687, 0.7058824, 0.74509805, 1)
+theme_override_fonts/normal_font = ExtResource("10_eyjyi")
 theme_override_font_sizes/normal_font_size = 24
 text = "]"
 fit_content = true
@@ -482,18 +497,21 @@ scroll_active = false
 [node name="SP" type="RichTextLabel" parent="HackyAssHboxContainer" unique_id=269645598]
 layout_mode = 2
 theme_override_colors/default_color = Color(0.19215687, 0.7058824, 0.74509805, 1)
+theme_override_fonts/normal_font = ExtResource("10_eyjyi")
 fit_content = true
 scroll_active = false
 
 [node name="SP5" type="RichTextLabel" parent="HackyAssHboxContainer" unique_id=649043744]
 layout_mode = 2
 theme_override_colors/default_color = Color(0.19215687, 0.7058824, 0.74509805, 1)
+theme_override_fonts/normal_font = ExtResource("10_eyjyi")
 fit_content = true
 scroll_active = false
 
 [node name="SP3" type="RichTextLabel" parent="HackyAssHboxContainer" unique_id=1287835613]
 layout_mode = 2
 theme_override_colors/default_color = Color(0.19215687, 0.7058824, 0.74509805, 1)
+theme_override_fonts/normal_font = ExtResource("10_eyjyi")
 fit_content = true
 scroll_active = false
 
@@ -501,6 +519,7 @@ scroll_active = false
 material = SubResource("ShaderMaterial_ry6iv")
 layout_mode = 2
 theme_override_colors/default_color = Color(0.19215687, 0.7058824, 0.74509805, 1)
+theme_override_fonts/normal_font = ExtResource("10_eyjyi")
 theme_override_font_sizes/normal_font_size = 24
 text = "T"
 fit_content = true
@@ -510,6 +529,7 @@ scroll_active = false
 material = SubResource("ShaderMaterial_vuak6")
 layout_mode = 2
 theme_override_colors/default_color = Color(0.19215687, 0.7058824, 0.74509805, 1)
+theme_override_fonts/normal_font = ExtResource("10_eyjyi")
 theme_override_font_sizes/normal_font_size = 24
 text = "O"
 fit_content = true
@@ -518,18 +538,21 @@ scroll_active = false
 [node name="SP2" type="RichTextLabel" parent="HackyAssHboxContainer" unique_id=2014765553]
 layout_mode = 2
 theme_override_colors/default_color = Color(0.19215687, 0.7058824, 0.74509805, 1)
+theme_override_fonts/normal_font = ExtResource("10_eyjyi")
 fit_content = true
 scroll_active = false
 
 [node name="SP4" type="RichTextLabel" parent="HackyAssHboxContainer" unique_id=461181]
 layout_mode = 2
 theme_override_colors/default_color = Color(0.19215687, 0.7058824, 0.74509805, 1)
+theme_override_fonts/normal_font = ExtResource("10_eyjyi")
 fit_content = true
 scroll_active = false
 
 [node name="SP9" type="RichTextLabel" parent="HackyAssHboxContainer" unique_id=1092729403]
 layout_mode = 2
 theme_override_colors/default_color = Color(0.19215687, 0.7058824, 0.74509805, 1)
+theme_override_fonts/normal_font = ExtResource("10_eyjyi")
 fit_content = true
 scroll_active = false
 
@@ -537,6 +560,7 @@ scroll_active = false
 material = SubResource("ShaderMaterial_02vty")
 layout_mode = 2
 theme_override_colors/default_color = Color(0.19215687, 0.7058824, 0.74509805, 1)
+theme_override_fonts/normal_font = ExtResource("10_eyjyi")
 theme_override_font_sizes/normal_font_size = 24
 text = "R"
 fit_content = true
@@ -546,6 +570,7 @@ scroll_active = false
 material = SubResource("ShaderMaterial_2pf0g")
 layout_mode = 2
 theme_override_colors/default_color = Color(0.19215687, 0.7058824, 0.74509805, 1)
+theme_override_fonts/normal_font = ExtResource("10_eyjyi")
 theme_override_font_sizes/normal_font_size = 24
 text = "E"
 fit_content = true
@@ -555,6 +580,7 @@ scroll_active = false
 material = SubResource("ShaderMaterial_0rrk5")
 layout_mode = 2
 theme_override_colors/default_color = Color(0.19215687, 0.7058824, 0.74509805, 1)
+theme_override_fonts/normal_font = ExtResource("10_eyjyi")
 theme_override_font_sizes/normal_font_size = 24
 text = "S"
 fit_content = true
@@ -564,6 +590,7 @@ scroll_active = false
 material = SubResource("ShaderMaterial_vofq6")
 layout_mode = 2
 theme_override_colors/default_color = Color(0.19215687, 0.7058824, 0.74509805, 1)
+theme_override_fonts/normal_font = ExtResource("10_eyjyi")
 theme_override_font_sizes/normal_font_size = 24
 text = "T"
 fit_content = true
@@ -573,6 +600,7 @@ scroll_active = false
 material = SubResource("ShaderMaterial_u5k8y")
 layout_mode = 2
 theme_override_colors/default_color = Color(0.19215687, 0.7058824, 0.74509805, 1)
+theme_override_fonts/normal_font = ExtResource("10_eyjyi")
 theme_override_font_sizes/normal_font_size = 24
 text = "A"
 fit_content = true
@@ -582,6 +610,7 @@ scroll_active = false
 material = SubResource("ShaderMaterial_7wq8h")
 layout_mode = 2
 theme_override_colors/default_color = Color(0.19215687, 0.7058824, 0.74509805, 1)
+theme_override_fonts/normal_font = ExtResource("10_eyjyi")
 theme_override_font_sizes/normal_font_size = 24
 text = "R"
 fit_content = true
@@ -591,6 +620,7 @@ scroll_active = false
 material = SubResource("ShaderMaterial_j6ext")
 layout_mode = 2
 theme_override_colors/default_color = Color(0.19215687, 0.7058824, 0.74509805, 1)
+theme_override_fonts/normal_font = ExtResource("10_eyjyi")
 theme_override_font_sizes/normal_font_size = 24
 text = "T"
 fit_content = true
