@@ -32,10 +32,10 @@ func explode():
 	exploding = true
 	SFX.play_once(self, SFX.bomb_explosion)
 	var interactables : Array[Interactable]
-	
+	a_sprite.play("detonate")
+	await a_sprite.animation_finished
 	for dir in G.DIRECTIONS:
 		interactables.append_array(find_interactables_at(global_position + dir * radius * G.TILE_SIZE))
-	
 	for i in interactables:
 		if i is Rock and !i.is_queued_for_deletion():
 			SFX.play_once(i, SFX.rock_break)
@@ -86,7 +86,7 @@ func destination_blocked(dir: Vector2) -> bool:
 	var hits = get_world_2d().direct_space_state.intersect_ray(query).get("collider")
 	print(hits)
 	# need to check whether queried objects are impassable or not 
-	if (hits is Interactable and hits.impassable) or hits is Player:
+	if (hits is Interactable and hits.impassable) or hits is Player or hits is Pit:
 		return true # get outta here!!!
 	
 	# no impassables? no problem

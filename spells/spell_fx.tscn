@@ -555,7 +555,7 @@ animations = [{
 }],
 "loop": 0,
 "name": &"fire_below_a",
-"speed": 12.0
+"speed": 15.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -833,3 +833,5 @@ script = ExtResource("1_o225r")
 scale = Vector2(0.187, 0.187)
 sprite_frames = SubResource("SpriteFrames_tyg4f")
 animation = &"fire_below_a"
+frame = 15
+frame_progress = 1.0
