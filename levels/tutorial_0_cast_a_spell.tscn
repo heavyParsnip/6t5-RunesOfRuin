@@ -316,6 +316,9 @@ sources/4 = SubResource("TileSetAtlasSource_1vncn")
 
 [node name="CharacterBody2D" parent="." unique_id=1028885159 instance=ExtResource("1_k3ueh")]
 position = Vector2(-224, 224)
+sprite_init_pos = null
+facing = null
+fiery = null
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=2103959822]
 z_index = -1
@@ -328,33 +331,93 @@ tile_map_data = PackedByteArray("AAD5/wQAAgACAAIAAAD//wQAAgADAAIAAAD///v/AgADAAE
 
 [node name="PushableWall" parent="." unique_id=741833010 instance=ExtResource("2_qwchh")]
 position = Vector2(-224, -32)
+move_block_mask = null
+move_duration = null
+impassable = null
+moveable = null
+onground = null
+is_burning = null
 
 [node name="PushableWall6" parent="." unique_id=1823622871 instance=ExtResource("2_qwchh")]
 position = Vector2(-352, 224)
+move_block_mask = null
+move_duration = null
+impassable = null
+moveable = null
+onground = null
+is_burning = null
 
 [node name="PushableWall7" parent="." unique_id=105908780 instance=ExtResource("2_qwchh")]
 position = Vector2(-288, 160)
+move_block_mask = null
+move_duration = null
+impassable = null
+moveable = null
+onground = null
+is_burning = null
 
 [node name="PushableWall8" parent="." unique_id=932459576 instance=ExtResource("2_qwchh")]
 position = Vector2(-160, 160)
+move_block_mask = null
+move_duration = null
+impassable = null
+moveable = null
+onground = null
+is_burning = null
 
 [node name="PushableWall9" parent="." unique_id=422192368 instance=ExtResource("2_qwchh")]
 position = Vector2(-96, 224)
+move_block_mask = null
+move_duration = null
+impassable = null
+moveable = null
+onground = null
+is_burning = null
 
 [node name="PushableWall10" parent="." unique_id=541487286 instance=ExtResource("2_qwchh")]
 position = Vector2(-224, 96)
+move_block_mask = null
+move_duration = null
+impassable = null
+moveable = null
+onground = null
+is_burning = null
 
 [node name="PushableWall2" parent="." unique_id=1947147048 instance=ExtResource("2_qwchh")]
 position = Vector2(-288, -96)
+move_block_mask = null
+move_duration = null
+impassable = null
+moveable = null
+onground = null
+is_burning = null
 
 [node name="PushableWall3" parent="." unique_id=1441260042 instance=ExtResource("2_qwchh")]
 position = Vector2(-352, -160)
+move_block_mask = null
+move_duration = null
+impassable = null
+moveable = null
+onground = null
+is_burning = null
 
 [node name="PushableWall4" parent="." unique_id=1994433394 instance=ExtResource("2_qwchh")]
 position = Vector2(-160, -96)
+move_block_mask = null
+move_duration = null
+impassable = null
+moveable = null
+onground = null
+is_burning = null
 
 [node name="PushableWall5" parent="." unique_id=1833287925 instance=ExtResource("2_qwchh")]
 position = Vector2(-96, -160)
+move_block_mask = null
+move_duration = null
+impassable = null
+moveable = null
+onground = null
+is_burning = null
 
 [node name="level_exit" parent="." unique_id=1687013650 instance=ExtResource("4_lanhn")]
 position = Vector2(-224, -160)
