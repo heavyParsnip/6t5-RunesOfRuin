@@ -7,7 +7,8 @@
 size = Vector2(64, 64)
 
 [node name="Pit" type="Area2D" unique_id=1823622871]
-collision_layer = 3
+collision_layer = 131
+collision_mask = 129
 script = ExtResource("1_47xf2")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=963806180]
