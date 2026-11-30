@@ -23,7 +23,7 @@ var inputs = {
 @onready var reset_timer : Timer = $ResetTimer
 @onready var sprite : AnimatedSprite2D = $AnimatedSprite2D
 @export var sprite_init_pos : float = -11.0
-var hold_time : float = 1.2
+var hold_time : float = 0.9
 @export var facing : Direction = Direction.DOWN
 var is_moving : bool = false # make this into a state machine later if necessary
 var floating : bool = false
@@ -65,8 +65,8 @@ func _ready():
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta):
-	if fiery:
-		sprite.modulate = Color(sprite.modulate.r, fposmod(sprite.modulate.g - 1.0 * delta, 1.0), fposmod(sprite.modulate.b - 1.0 * delta, 1.0))
+	#if fiery:
+		#sprite.modulate = Color(sprite.modulate.r, fposmod(sprite.modulate.g - 1.0 * delta, 1.0), fposmod(sprite.modulate.b - 1.0 * delta, 1.0))
 	
 	# changed the raycast to handle the input action rather than direction
 	if is_moving:
@@ -160,11 +160,11 @@ func get_wind(dir : Vector2):
 	if !floating:
 		floating = true
 		# bob up and down
-		sprite.global_position.y = global_position.y - 10
+		sprite.global_position.y = global_position.y - 21
 		sprite.material.set_shader_parameter("onoff", 1.0)
 	else:
 		floating = false
-		sprite.global_position.y = global_position.y
+		sprite.global_position.y = global_position.y - 11
 		sprite.material.set_shader_parameter("onoff", 0.0)
 
 	SFX.set_loop(self, &"WindBelowAudio", SFX.wind_below, floating)
@@ -174,12 +174,14 @@ func get_fire():
 		fiery = true
 	elif fiery:
 		fiery = false
-		sprite.modulate = Color(1.0, 1.0, 1.0)
+		#sprite.modulate = Color(1.0, 1.0, 1.0)
 
 	SFX.set_loop(self, &"FireBelowAudio", SFX.fire_below, fiery)
 
 func reset_level():
 	print("Resetting level...")
+	FadeScreen.transition()
+	await FadeScreen.on_transition_finished
 	get_tree().reload_current_scene()
 
 func _on_move_tween_finished():

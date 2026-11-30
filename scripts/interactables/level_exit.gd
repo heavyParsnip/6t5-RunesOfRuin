@@ -36,7 +36,10 @@ func win_level():
 	# If another level exists, advance to it
 	print("level complete!")
 	if next_level_path:
-		get_tree().change_scene_to_file(next_level_path)
+		FadeScreen.transition()
+		var tree = get_tree() # weird thing
+		await FadeScreen.on_transition_finished
+		tree.change_scene_to_file(next_level_path)
 
 func shape_query():
 	var query := PhysicsShapeQueryParameters2D.new()
